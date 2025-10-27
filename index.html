@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouad Eddamnaty - Young Developer & Ethical Hacker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .age-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        section {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            color: white;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .skill-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .project-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: all 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .project-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .project-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+
+        .project-link:hover {
+            background: #764ba2;
+        }
+
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .certificate-card {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .certificate-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .certificate-card h3 {
+            color: #d84315;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            color: #666;
+        }
+
+        .social-links {
+            margin-top: 20px;
+        }
+
+        .social-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 5px;
+            transition: background 0.3s;
+        }
+
+        .social-link:hover {
+            background: #764ba2;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .skills-grid, .projects-grid, .certificates-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-img">ME</div>
+            <h1>Mouad Eddamnaty</h1>
+            <p class="tagline">Young Developer | Ethical Hacker | AI Enthusiast</p>
+            <div class="age-badge">🎂 10 Years Old Prodigy</div>
+            <p style="margin-top: 15px; color: #666;">Passionate about technology, cybersecurity, and artificial intelligence</p>
+        </header>
+
+        <section>
+            <h2>💡 About Me</h2>
+            <p style="font-size: 1.1em; color: #555;">
+                Hi! I'm Mouad Eddamnaty, a 10-year-old technology enthusiast from Morocco. Despite my young age, I have developed a strong passion for programming, ethical hacking, and artificial intelligence. I love creating projects, learning new technologies, and solving complex problems. I believe that age is just a number when it comes to pursuing your dreams!
+            </p>
+        </section>
+
+        <section>
+            <h2>🚀 My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>🔐 Ethical Hacking</h3>
+                    <p>Cybersecurity & penetration testing</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🤖 Artificial Intelligence</h3>
+                    <p>Machine learning & AI development</p>
+                </div>
+                <div class="skill-card">
+                    <h3>💻 Programming</h3>
+                    <p>Python, JavaScript, Web Development</p>
+                </div>
+                <div class="skill-card">
+                    <h3>🌐 Web Security</h3>
+                    <p>Secure web applications & testing</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🛠️ My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>IA Security 🔒</h3>
+                    <p>An artificial intelligence-based security system that detects and prevents potential threats using machine learning algorithms.</p>
+                    <a href="https://github.com/mouadfff/IA_cecurity.git" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <h3>ChatPap 💬</h3>
+                    <p>A modern chat application with real-time messaging features and user-friendly interface.</p>
+                    <a href="https://github.com/mouadfff/ChatPap.git" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Personal Website 🌟</h3>
+                    <p>My personal portfolio website showcasing my projects and skills in web development.</p>
+                    <a href="https://github.com/mouadfff/sitmouad.git" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Python Camera 📷</h3>
+                    <p>A Python-based camera application with image processing and computer vision capabilities.</p>
+                    <a href="https://github.com/mouadfff/pythoncamera.git" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <h3>Web Security Tool 🛡️</h3>
+                    <p>A comprehensive web security testing tool for identifying vulnerabilities in web applications.</p>
+                    <a href="https://github.com/mouadfff/websecureti.git" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🏆 Certifications</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3>General Algorithms</h3>
+                    <p><strong>Pathacks.com</strong></p>
+                    <p>Completed: October 18, 2025</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Mastered fundamental algorithms and data structures</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">🔐</div>
+                    <h3>Ethical Hacking</h3>
+                    <p><strong>International Platform</strong></p>
+                    <p>Certified in cybersecurity and ethical hacking techniques</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">💻</div>
+                    <h3>Programming</h3>
+                    <p><strong>International Platform</strong></p>
+                    <p>Advanced programming concepts and best practices</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <h2 style="color: #667eea; border: none; padding: 0; margin-bottom: 15px;">📬 Get In Touch</h2>
+            <p>Interested in collaborating or learning more about my projects?</p>
+            <div class="social-links">
+                <a href="https://github.com/mouadfff" target="_blank" class="social-link">GitHub</a>
+                <a href="mailto:ilyassmouad71@gmail.com.com" class="social-link">Email</a>
+            </div>
+            <p style="margin-top: 25px; color: #999;">© 2025 Mouad Eddamnaty - Young Tech Enthusiast</p>
+        </footer>
+    </div>
+</body>
